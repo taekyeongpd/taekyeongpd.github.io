@@ -1,0 +1,38 @@
+# 태경 PD · AI 영상 포트폴리오 · robots.txt
+# 사람과 AI 검색(AEO/GEO) 모두에게 공개된 사이트입니다.
+
+User-agent: *
+Allow: /
+
+# ── AI 검색·학습 크롤러 (명시 허용) ──
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://taekyeongpd.github.io/sitemap.xml
