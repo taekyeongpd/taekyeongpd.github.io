@@ -15,27 +15,25 @@
 
 ## 페이지
 - 홈: https://taekyeongpd.github.io/
-- AI 작품 15편: https://taekyeongpd.github.io/ai-works.html
+- AI 작품 13편: https://taekyeongpd.github.io/ai-works.html
 - 실사 릴스 11편: https://taekyeongpd.github.io/reels.html
 - 태경 PD 소개: https://taekyeongpd.github.io/about.html
 - 제작·협업 문의: https://taekyeongpd.github.io/contact.html
 
-## AI 작품 15편
-1. For You — AI 뮤직비디오 (16:9) — 음악의 감정을 한 편의 브랜드 필름처럼 보이게 만드는 AI 뮤직비디오 — https://kim-creator-portfolio.corean777.chatgpt.site/videos/ai-mv-for-you-web.mp4
-2. 숏드라마 육아전쟁 — AI 숏드라마 (16:9) — 갈등, 감정, 반전을 짧은 영상 안에 압축합니다. — https://kim-creator-portfolio.corean777.chatgpt.site/videos/showreel-drama-web.mp4
-3. 어린왕자 — AI 뮤직비디오 (16:9) — 스토리가 있는 음악은 더 오래 기억됩니다. — https://kim-creator-portfolio.corean777.chatgpt.site/videos/ai-mv-little-prince-web.mp4
-4. 파전 애니 — AI 애니메이션 (16:9) — 음식 콘텐츠도 애니메이션이 되면 캐릭터 있는 광고가 됩니다. — https://kim-creator-portfolio.corean777.chatgpt.site/videos/ai-animation-pajeon-web.mp4
-5. GPT 이미지 브이로그 생성 — AI 브이로그 (16:9) — 이미지 생성부터 영상 전환까지 강의형 콘텐츠로 설계합니다. — https://kim-creator-portfolio.corean777.chatgpt.site/videos/showreel-vlog-web.mp4
-6. 여운헤어 2 — AI 광고 (16:9) — 고객의 변화가 곧 브랜드의 설득 포인트가 됩니다. — https://kim-creator-portfolio.corean777.chatgpt.site/videos/ai-ad-yeounhair2-web.mp4
-7. 빽다방 — AI 광고 (16:9) — 익숙한 브랜드도 새 장면을 만나면 다시 보입니다. — https://kim-creator-portfolio.corean777.chatgpt.site/videos/ai-ad-paikdabang-web.mp4
-8. 하린이네 쭈꾸미 가로형 — AI 광고 (16:9) — 브랜드 캠페인과 상세페이지에 쓰기 좋은 가로형 광고 컷 — https://kim-creator-portfolio.corean777.chatgpt.site/videos/ai-ad-harin-jjukkumi-landscape-web.mp4
-9. 여운헤어 — AI 광고 (9:16) — 시술 전후의 변화가 감정 있는 광고가 됩니다. — https://kim-creator-portfolio.corean777.chatgpt.site/videos/ai-ad-harin-jjukkumi-web.mp4
-10. 수분크림 — AI 광고 (9:16) — 제품의 기능보다 먼저, 사용하고 싶은 느낌을 만듭니다. — https://kim-creator-portfolio.corean777.chatgpt.site/videos/ai-ad-moisture-cream-web.mp4
-11. 에사비 — AI 광고 (9:16) — 낯선 제품도 15초 안에 이해되는 장면으로 바꿉니다. — https://kim-creator-portfolio.corean777.chatgpt.site/videos/ai-ad-esabi-web.mp4
-12. 하린이네 쭈꾸미 세로형 — AI 광고 (9:16) — 모바일에서 바로 멈추게 하는 외식 브랜드 숏폼 광고 — https://kim-creator-portfolio.corean777.chatgpt.site/videos/ai-ad-harin-jjukkumi-vertical-web.mp4
-13. B급 패러디4 — AI 패러디 광고 (9:16) — 가볍게 시작해도 기억에는 세게 남는 광고형 숏폼 — https://kim-creator-portfolio.corean777.chatgpt.site/videos/showreel-parody-web.mp4
-14. 두번째 스무살 — AI 숏폼 (9:16) — 15초 안에 인물의 분위기와 서사를 남기는 세로형 AI 숏폼 — https://kim-creator-portfolio.corean777.chatgpt.site/videos/ai-shortform-second-twenty-web.mp4
-15. 요리 숏폼 — AI 숏폼 (16:9) — 짧은 조리 과정도 기획이 들어가면 광고 소재가 됩니다. — https://kim-creator-portfolio.corean777.chatgpt.site/videos/ai-shortform-cooking-web.mp4
+## AI 작품 13편 (가로 16:9 7편 · 세로 9:16 6편)
+1. For You — AI 뮤직비디오 (16:9 · AI 뮤비 · 숏드라마) — 음악의 감정을 한 편의 브랜드 필름처럼 보이게 만드는 AI 뮤직비디오 — https://kim-creator-portfolio.corean777.chatgpt.site/videos/ai-mv-for-you-web.mp4
+2. 숏드라마 육아전쟁 — AI 숏드라마 (16:9 · AI 뮤비 · 숏드라마) — 갈등, 감정, 반전을 짧은 영상 안에 압축합니다. — https://kim-creator-portfolio.corean777.chatgpt.site/videos/showreel-drama-web.mp4
+3. 어린왕자 — AI 뮤직비디오 (16:9 · AI 뮤비 · 숏드라마) — 스토리가 있는 음악은 더 오래 기억됩니다. — https://kim-creator-portfolio.corean777.chatgpt.site/videos/ai-mv-little-prince-web.mp4
+4. 파전 애니 — AI 애니메이션 (16:9 · AI 애니 · 기념일) — 음식 콘텐츠도 애니메이션이 되면 캐릭터 있는 광고가 됩니다. — https://kim-creator-portfolio.corean777.chatgpt.site/videos/ai-animation-pajeon-web.mp4
+5. 나비넥타이 아기 돌잔치 — AI 기념일 영상 (16:9 · AI 애니 · 기념일) — 빨간 나비넥타이를 매고 앉은 아기의 첫 생일, 표정 하나하나를 담은 기념 영상. — https://taekyeongpd.github.io/assets/videos/ai-ani-baby-doljanchi-web.mp4
+6. 여운헤어 2 — AI 광고 (16:9 · 가로 광고) — 고객의 변화가 곧 브랜드의 설득 포인트가 됩니다. — https://kim-creator-portfolio.corean777.chatgpt.site/videos/ai-ad-yeounhair2-web.mp4
+7. 하린이네 쭈꾸미 가로형 — AI 광고 (16:9 · 가로 광고) — 브랜드 캠페인과 상세페이지에 쓰기 좋은 가로형 광고 컷 — https://kim-creator-portfolio.corean777.chatgpt.site/videos/ai-ad-harin-jjukkumi-landscape-web.mp4
+8. 수분크림 — AI 광고 (9:16 · 세로 제품 · 브랜드 광고) — 제품의 기능보다 먼저, 사용하고 싶은 느낌을 만듭니다. — https://kim-creator-portfolio.corean777.chatgpt.site/videos/ai-ad-moisture-cream-web.mp4
+9. 에사비 — AI 광고 (9:16 · 세로 제품 · 브랜드 광고) — 낯선 제품도 15초 안에 이해되는 장면으로 바꿉니다. — https://kim-creator-portfolio.corean777.chatgpt.site/videos/ai-ad-esabi-web.mp4
+10. 야외 숯불 팬 요리 — AI 광고 (9:16 · 세로 제품 · 브랜드 광고) — 숯불 위 미니 팬에 스테이크를 굽는 15초 미니어처 푸드 영상. — https://taekyeongpd.github.io/assets/videos/ai-ad-campfire-pan-web.mp4
+11. 겨울엔 굴보쌈 한 상 — AI 3D 애니메이션 (9:16 · AI 3D 숏폼 · 스토리) — 눈 내린 시골집 부엌에서 굴과 보쌈으로 겨울 한 상을 차리기까지, 3D 애니메이션. — https://taekyeongpd.github.io/assets/videos/ai-3d-gulbossam-web.mp4
+12. 겨울 온실 딸기 — AI 3D 애니메이션 (9:16 · AI 3D 숏폼 · 스토리) — 눈 내린 온실에서 딸기를 따서 생크림 디저트로 완성하는 30초 3D 애니메이션. — https://taekyeongpd.github.io/assets/videos/ai-3d-strawberry-web.mp4
+13. 두번째 스무살 — AI 숏폼 (9:16 · AI 3D 숏폼 · 스토리) — 15초 안에 인물의 분위기와 서사를 남기는 세로형 AI 숏폼 — https://kim-creator-portfolio.corean777.chatgpt.site/videos/ai-shortform-second-twenty-web.mp4
 
 ## 실사 릴스 11편
 1. 흑백사진관 — 휴먼다큐·인물 (9:16) — 흑백사진관의 분위기와 인물의 순간을 휴먼다큐 톤으로 담은 대표 릴스입니다. 실제 공간과 표정, 짧게 스쳐가는 감정을 따라가며 한 사람의 이야기가 느껴지도록 구성했습니다. — https://kim-creator-portfolio.corean777.chatgpt.site/videos/reels-feature-human-docu-web.mp4

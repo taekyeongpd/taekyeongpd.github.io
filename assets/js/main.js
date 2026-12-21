@@ -85,16 +85,40 @@
   var filterBtns = Array.prototype.slice.call(doc.querySelectorAll('[data-filter]'));
   var resultEl = doc.getElementById('filterResult');
 
+  // 예전 공유 링크·버튼 호환용 별칭 (?cat=mv / short / ad)
+  var FILTER_ALIASES = { mv: 'mv-drama', short: '3d-short', ad: 'brand-ad' };
+
   function matchesFilter(card, f) {
     if (!f || f === 'all') return true;
     var cat = card.getAttribute('data-cat') || '';
-    if (f === 'ad') return /(^|\s)(land|vert)(\s|$)/.test(cat);
     return cat.split(/\s+/).indexOf(f) !== -1;
   }
 
-  function applyFilter(f) {
+  // 필터 적용 뒤: 카드 수에 맞춰 유형 그룹·비율 섹션의 개수를 갱신하고
+  // 남은 카드가 없는 그룹/섹션은 숨겨 빈칸이 생기지 않게 합니다.
+  function syncGroups() {
+    doc.querySelectorAll('.ratio-section').forEach(function (section) {
+      var ratioShown = 0;
+      section.querySelectorAll('.type-group').forEach(function (group) {
+        var n = 0;
+        group.querySelectorAll('[data-work]').forEach(function (card) {
+          if (!card.classList.contains('is-hidden')) n += 1;
+        });
+        group.hidden = n === 0;
+        var tc = group.querySelector('[data-type-count]');
+        if (tc) tc.textContent = n;
+        ratioShown += n;
+      });
+      section.hidden = ratioShown === 0;
+      var rc = section.querySelector('[data-ratio-count]');
+      if (rc) rc.textContent = ratioShown;
+    });
+  }
+
+  function applyFilter(raw) {
     if (!filterBtns.length) return;
-    var valid = f === 'ad' || filterBtns.some(function (b) { return b.getAttribute('data-filter') === f; });
+    var f = FILTER_ALIASES[raw] || raw;
+    var valid = filterBtns.some(function (b) { return b.getAttribute('data-filter') === f; });
     if (!valid) f = 'all';
     var shown = 0;
     workCards.forEach(function (card) {
@@ -107,9 +131,9 @@
     });
     filterBtns.forEach(function (b) {
       var key = b.getAttribute('data-filter');
-      var on = key === f || (f === 'ad' && (key === 'land' || key === 'vert'));
-      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      b.setAttribute('aria-pressed', key === f ? 'true' : 'false');
     });
+    syncGroups();
     if (resultEl) {
       resultEl.innerHTML = '<strong>' + shown + '</strong>편 표시';
     }
@@ -118,7 +142,11 @@
   if (filterBtns.length) {
     filterBtns.forEach(function (b) {
       b.addEventListener('click', function () {
-        applyFilter(b.getAttribute('data-filter'));
+        var key = b.getAttribute('data-filter');
+        applyFilter(key);
+        try {
+          window.history.replaceState(null, '', window.location.pathname + (key === 'all' ? '' : '?cat=' + encodeURIComponent(key)));
+        } catch (e) { /* file:// — ignore */ }
       });
     });
     var params = new URLSearchParams(window.location.search);
