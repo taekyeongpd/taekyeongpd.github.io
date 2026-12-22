@@ -96,19 +96,40 @@
 
   // 필터 적용 뒤: 카드 수에 맞춰 유형 그룹·비율 섹션의 개수를 갱신하고
   // 남은 카드가 없는 그룹/섹션은 숨겨 빈칸이 생기지 않게 합니다.
+  // 세로 9:16 처럼 유형을 한 그리드로 합친 묶음은 남은 카드 유형에 따라 제목·설명이 바뀝니다.
   function syncGroups() {
     doc.querySelectorAll('.ratio-section').forEach(function (section) {
       var ratioShown = 0;
-      section.querySelectorAll('.type-group').forEach(function (group) {
+      var groups = section.querySelectorAll('.type-group');
+      groups.forEach(function (group) {
         var n = 0;
+        var types = [];
         group.querySelectorAll('[data-work]').forEach(function (card) {
-          if (!card.classList.contains('is-hidden')) n += 1;
+          if (!card.classList.contains('is-hidden')) {
+            n += 1;
+            var t = card.getAttribute('data-type');
+            if (t && types.indexOf(t) === -1) types.push(t);
+          }
         });
         group.hidden = n === 0;
         var tc = group.querySelector('[data-type-count]');
         if (tc) tc.textContent = n;
+        var titleEl = group.querySelector('[data-group-title]');
+        if (titleEl) {
+          var key = types.length === 1 ? types[0] : 'all';
+          var title = group.getAttribute('data-title-' + key) || group.getAttribute('data-title-all');
+          var desc = group.getAttribute('data-desc-' + key) || group.getAttribute('data-desc-all');
+          var descEl = group.querySelector('[data-group-desc]');
+          if (title) titleEl.textContent = title;
+          if (descEl && desc) descEl.textContent = desc;
+        }
         ratioShown += n;
       });
+      if (!groups.length) {
+        section.querySelectorAll('[data-work]').forEach(function (card) {
+          if (!card.classList.contains('is-hidden')) ratioShown += 1;
+        });
+      }
       section.hidden = ratioShown === 0;
       var rc = section.querySelector('[data-ratio-count]');
       if (rc) rc.textContent = ratioShown;
